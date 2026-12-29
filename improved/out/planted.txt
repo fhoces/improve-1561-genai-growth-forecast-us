@@ -1,0 +1,3 @@
+CAUGHT	ICT offset left out	FAILED	MAIN US change in 2034 rounds to 0.4 (appendix, Change row; p.15)	0.8772 vs 0.4
+CAUGHT	no lag and adoption 5 years earlier	FAILED	MAIN US change in 2034 rounds to 0.4 (appendix, Change row; p.15)	0.0829 vs 0.4
+CAUGHT	missing input file	STOP: input missing: EMPENGUSA148NRUG.csv

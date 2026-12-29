@@ -1,0 +1,4 @@
+file	address	date	sha256
+AVHWPEUSA065NRUG.csv	https://fred.stlouisfed.org/graph/fredgraph.csv?id=AVHWPEUSA065NRUG	2026-12-28	cfbc7b35353abd9c48c37e67393b7d0ce52aa6e83920b52f7a140e1157588d4d
+EMPENGUSA148NRUG.csv	https://fred.stlouisfed.org/graph/fredgraph.csv?id=EMPENGUSA148NRUG	2026-12-28	67b971a80473d76100aaa952417398a27820c5edc1c8ad159f6d469c4fa1d4a1
+RGDPNAUSA666NRUG.csv	https://fred.stlouisfed.org/graph/fredgraph.csv?id=RGDPNAUSA666NRUG	2026-12-28	0546f195300d71d88d5da242160e268297cdd6b776bc86743a6ef27cfb76e1d3

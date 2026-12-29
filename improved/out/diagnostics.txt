@@ -1,0 +1,6 @@
+Diagnostics, added after the run; they do not decide the level.
+1. US Change row of the appendix against ours rounded to one decimal, 2027 to 2034:
+   appendix 0.1 0.2 0.2 0.3 0.3 0.4 0.4 0.4
+   ours     0.1 0.1 0.2 0.2 0.3 0.3 0.4 0.4 (unrounded 0.104 0.140 0.182 0.228 0.274 0.317 0.352 0.375)
+   Three of eight years differ by 0.1; ours runs about one year behind. 2023 to 2026: the authors set 0.0 by choice (p.16), ours is 0.04 to 0.08.
+2. Over the printed ranges (lag 5 to 10 years, shape normal or logistic, slowing 0.10 to 0.20) the 2034 change runs from 0.26 to 0.51; 9 of 18 corners round to 0.4 (corrected at the second check, was 10) (out/sweep-diagnostic.tsv).

@@ -1,0 +1,33 @@
+FROZEN NOTE, study 1561 (Briggs, Kodnani et al., Goldman Sachs, 29 October 2023). Written before any result was computed by code.
+Clock (output of the command date): Mon Dec 28 16:41:54 PST 2026
+
+Main number: the upgrade of the US GDP growth forecast for 2034 from generative AI, 0.4 percentage points (text p.15 "a growth boost of 0.4pp in the US ... by 2034"; appendix US block, Change row, 2034 = 0.4; Previous 1.9, New 2.3).
+
+Match rule: the number has one digit, so our US change for 2034, computed with the frozen choices below, must round to 0.4 (0.35 <= x < 0.45). Same direction (positive). One central run decides. No tuning after the run.
+How values not printed as numbers are handled: (a) the ICT share is the 40% printed in the title of Exhibit 5 (the US bar, read by eye in the triage, is also about 40%; the read-off value is not used). (b) The US slowing is not printed; the printed average across economies, 0.15pp (p.15), stands in for the US. (c) The lag (5-10 years), the terminal rate and the shape are printed as ranges or words: the midpoint or the plain reading is taken, below. Because (b) is a stand-in and (a) is an average applied to the US, a match is filed at 6 with the mark "some inputs as printed, the US slowing as the printed average"; a miss at 5. A sweep over the printed ranges is a diagnostic only and never decides.
+
+Inputs:
+1. AI boost to US productivity growth 1.5pp a year over ten years (p.4, Exhibit 2; result of the March 2023 report of the same authors, taken as printed).
+2. Level rule (p.15): 1pp over 10 years = about 10% in levels. So L = 1.5 x 10 = 15 percent.
+3. ICT offset (p.15): full replacement of the ICT contribution for the years in which adoption rises from 10% to 90% of terminal; US years = 13 (p.13). ICT contribution = 0.40 x average US labor productivity growth 2000-2019.
+4. US labor productivity growth 2000-2019: GDP per hour worked from Penn World Table 10.01 on FRED (free, no key): RGDPNAUSA (real GDP at constant national prices), EMPENGUSA (persons engaged), AVHWPEUSA (average annual hours per worker). Growth = 100 x ln(X2019/X2000)/19. Fetched by script from fred.stlouisfed.org/graph/fredgraph.csv?id=<series>.
+5. Adoption (p.13): 10% of terminal reached in 2025, 13 years for the middle 80% (10% to 90%), 50% expected "by 2031-32".
+6. Intra-firm lag (p.13-14, p.15): gains of each adopting cohort realized linearly over 5-10 years; midpoint 7.5 years.
+7. Slowing (p.15): counterfactual growth slows linearly to the end of the horizon, by 0.15pp on average; at 2034 the full 0.15 is subtracted.
+
+Choices the paper leaves open (option chosen, why):
+C1 shape of cumulative adoption: normal distribution function ("bell curve" of marginal adoption, p.13). Alternative logistic in the diagnostic only.
+C2 the 10% in 2025 is 10% of the terminal rate (the start of the middle 80% of adopters), so the terminal rate does not enter; the full level boost is realized (p.15 "will be fully realized").
+C3 timing: a calendar year t is the interval [t, t+1); its annual value sits at t+0.5. F(2025.5)=0.10, F(2038.5)=0.90, so the median is 2032.0 (fits "2031-32").
+C4 lag kernel: each cohort's gain spreads evenly over the 7.5 years after adoption (uniform kernel, continuous time, numerical grid of 0.01 year).
+C5 growth boost in year t (pp) = N x [G(t+0.5) - G(t-0.5)], where G is the realized share (adoption convolved with the lag) and N = L - ICT x 13 is the net level boost in percent. Linear in levels, no compounding (the paper's own rule in input 2 is linear).
+C6 change in 2034 = boost(2034) - 0.15.
+C7 ICT contribution = direct plus indirect (Exhibit 5 combines both; p.7 "combining our estimates of ICT's direct and indirect contributions").
+C8 period "2000-2019" read as growth from 2000 to 2019, 19 years.
+
+Intermediate checks (not deciding): median of adoption in 2031-32 (p.13); US marginal adoption peak near 8% of firms in the 2030s (Exhibit 13, drawn; times terminal 0.95 for this check only); US change in 2027 rounds to 0.1 or less (p.16: no boost above 0.1pp until 2027).
+
+Tests that must fail (planted errors): (i) ICT offset left out -> change far above 0.45; (ii) lag set to 0 and median shifted 5 years earlier -> different 2034 value; (iii) a missing input file -> clear stop.
+
+What I had already seen of the result: no code output. While reading I made a rough mental estimate with a guessed productivity growth of about 1.5 percent and a normal approximation of the lag; it gave about 0.35, at the edge of the band. The choices above were set before that estimate and are not changed by it.
+Added Mon Dec 28 16:42:21 PST 2026: the FRED ids in input 4 are written short; the files fetched are the same Penn World Table series under their full FRED ids RGDPNAUSA666NRUG, EMPENGUSA148NRUG, AVHWPEUSA065NRUG (the short ids answered 404). No result had been computed.

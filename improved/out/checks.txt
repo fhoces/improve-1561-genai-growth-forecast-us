@@ -1,0 +1,4 @@
+PASSED	MAIN US change in 2034 rounds to 0.4 (appendix, Change row; p.15)	0.3748 vs 0.4
+PASSED	US change in 2027 at most 0.1 after rounding (p.16)	0.1044 vs <=0.1
+PASSED	adoption median in 2031-32 (p.13)	2032.0 vs 2031.0-2033.0
+PASSED	marginal adoption peak near 8% of firms, in the 2030s (Exhibit 13, drawn; x0.95 terminal)	7.42% in 2031 vs about 8%

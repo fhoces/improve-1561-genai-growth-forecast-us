@@ -1,0 +1,15 @@
+{
+  "ai_boost_pp_per_year": {"value": 1.5, "where": "p.4 and Exhibit 2 (from the March 2023 report)"},
+  "level_years": {"value": 10, "where": "p.15: 1pp over 10 years is about 10% in levels"},
+  "ict_share_of_lp_growth": {"value": 0.40, "where": "Exhibit 5 title, p.7 (direct plus indirect)"},
+  "lp_period": {"value": [2000, 2019], "where": "p.6 and Exhibit 5: 2000-2019"},
+  "adoption_10pct_year": {"value": 2025, "where": "p.13: 10% of US firms by 2025"},
+  "adoption_10_to_90_years": {"value": 13, "where": "p.13: 13 years for the middle 80% of US adopters"},
+  "shape": {"value": "normal", "where": "p.13 'bell curve' of marginal adoption; open choice C1", "options": ["normal", "logistic"]},
+  "year_point_offset": {"value": 0.5, "where": "open choice C3: annual value sits mid-year"},
+  "lag_years": {"value": 7.5, "where": "p.14 and p.15: linear over 5-10 years; midpoint, open choice C4"},
+  "slowing_pp_at_end": {"value": 0.15, "where": "p.15: average across economies, stands in for the US"},
+  "horizon": {"value": [2023, 2034], "where": "appendix table years"},
+  "grid_step": {"value": 0.01, "where": "numerical grid, years"},
+  "include_ict_offset": {"value": true, "where": "p.15; switch for the planted-error test only"}
+}

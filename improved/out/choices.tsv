@@ -1,0 +1,14 @@
+setting	value	where in the paper
+ai_boost_pp_per_year	1.5	p.4 and Exhibit 2 (from the March 2023 report)
+level_years	10	p.15: 1pp over 10 years is about 10% in levels
+ict_share_of_lp_growth	0.4	Exhibit 5 title, p.7 (direct plus indirect)
+lp_period	[2000, 2019]	p.6 and Exhibit 5: 2000-2019
+adoption_10pct_year	2025	p.13: 10% of US firms by 2025
+adoption_10_to_90_years	13	p.13: 13 years for the middle 80% of US adopters
+shape	normal	p.13 'bell curve' of marginal adoption; open choice C1
+year_point_offset	0.5	open choice C3: annual value sits mid-year
+lag_years	7.5	p.14 and p.15: linear over 5-10 years; midpoint, open choice C4
+slowing_pp_at_end	0.15	p.15: average across economies, stands in for the US
+horizon	[2023, 2034]	appendix table years
+grid_step	0.01	numerical grid, years
+include_ict_offset	True	p.15; switch for the planted-error test only
