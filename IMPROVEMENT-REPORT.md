@@ -6,7 +6,7 @@
 | Authors | Joseph Briggs, Devesh Kodnani and co-authors (Goldman Sachs Global Economics Analyst), 2023 |
 | Version used | Report dated 29 October 2023, 23 pages, https://www.gspublishing.com/content/research/en/reports/2023/10/30/2d567ebf-0e7d-4769-8f01-7c62e894a779.pdf |
 | Census score before | 2 of 6: method described in detail; no code or data published |
-| Census score after | 4 of 6: the stated chain runs from printed parameters and one public series, and the main number misses (0.375 against 0.4, 6 percent below); a match would have been 6 with the mark "some inputs as printed; the US slowing is the printed average across economies" |
+| Census score after | 5 of 6 since 29 December 2026 (matches, from processed data or inputs as printed), under the match rule of that date: within 10 percent of the printed number (note of 29 December 2026 below). Before: 4 of 6: the stated chain runs from printed parameters and one public series, and the main number misses (0.375 against 0.4, 6 percent below); a match would have been 6 on the scale of 1 to 7 (5 today) with the mark "some inputs as printed; the US slowing is the printed average across economies" |
 | Date | 28 December 2026 |
 | Done by | Claude Opus 5.5, under the census project's improvement protocol |
 | Cost | 2.79 dollars at API list prices: 1.33 for the searches, the code and its checks and 1.46 for the second check and this repository |
@@ -43,3 +43,9 @@ Python 3, standard library only. From the folder `improved/`, after placing the 
 
 ## 9. Files
 No folder holds anything of the authors (they published no code or data). `improved/`: `code/` (model, runner, settings with the page of each value), `test/` (checks with the printed targets, the sweep, the planted errors), `inputs/SOURCES.tsv` (addresses and checksums of the three input files, which are not included), `out/` (results, checks and the diagnostics written after the result), `log/frozen.txt` (the note written before the run).
+
+## Note of 29 December 2026: the 10 percent match rule
+
+On 29 December 2026 the project lead changed the census project's match rule: a re-run number matches when it is within 10 percent of the printed number and in the same direction. The condition that it also round to the printed digits was dropped, and a printed bound is compared as the printed number. This report was written under the earlier rule (within 4 percent, and in some cases rounding to the printed digits). Nothing in the code or the outputs changed. 0.375 against the printed 0.4 is 6.3 percent below: a match. A match gives 5 of 6 ("6" in the table above was written on the census scale of 1 to 7, in use until 29 December 2026).
+
+29 December 2026: level 4 to 5, match rule changed to within 10 percent of the printed number (was 4 percent and rounding).
